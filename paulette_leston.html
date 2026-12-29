@@ -71,8 +71,37 @@
       font-size: 1rem;
     }
 
+    aside h2 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 0 0 0.75rem;
+      letter-spacing: 0.02em;
+    }
+
     aside p {
+      margin: 0 0 0.75rem;
+    }
+
+    aside p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      margin-top: 2.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(128, 128, 128, 0.35);
+      font-size: 1rem;
+    }
+
+    footer p {
       margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
     }
   </style>
 </head>
@@ -98,9 +127,16 @@
       </dl>
     </section>
 
-    <aside aria-label="Food Guidelines">
-      <p>If you bring food, it must be kosher.</p>
+    <aside aria-labelledby="food-contributions-heading">
+      <h2 id="food-contributions-heading">Food &amp; Contributions</h2>
+      <p>Light refreshments will be provided before and after the service.</p>
+      <p>Because we are hosted at Chabad, and must adhere to specific kosher guidelines, we kindly ask that you <em>please do not bring homemade dishes or potluck items.</em></p>
+      <p>If you would like to contribute toward the cost of the refreshments or the cost of the service in general, donations will gratefully be accepted. You can donate via Venmo at <a href="https://venmo.com/u/Lena-Chervin" target="_blank" rel="noopener noreferrer">https://venmo.com/u/Lena-Chervin</a> with the note &ldquo;Paulette Memorial&rdquo;, or reach out to me directly if Venmo doesn&rsquo;t work for you.</p>
     </aside>
   </main>
+
+  <footer>
+    <p>For more information, see the <a href="https://www.facebook.com/events/29730810046558450?active_tab=about" target="_blank" rel="noopener noreferrer">Facebook event</a>.</p>
+  </footer>
 </body>
 </html>
